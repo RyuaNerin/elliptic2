@@ -67,32 +67,32 @@ CURVE_PARAMS_CSV: Final[
 ] = {
     CurveTypes.WEIERSTRASS_BINARY_POLY: (
         "params_weierstrass_binary_poly.csv",
-        ["namespace", "name", "bits", "fx", "a2", "a6", "n", "h", "gx", "gy"],
-        ["namespace", "name", "bits"],
+        ["namespace", "name", "oid", "bits", "fx", "a2", "a6", "n", "h", "gx", "gy"],
+        ["namespace", "name", "oid", "bits"],
         ("", []),
     ),
     CurveTypes.WEIERSTRASS_PRIME: (
         "params_weierstrass_prime.csv",
-        ["namespace", "name", "bits", "p", "a", "b", "n", "h", "gx", "gy"],
-        ["namespace", "name", "bits"],
+        ["namespace", "name", "oid", "bits", "p", "a", "b", "n", "h", "gx", "gy"],
+        ["namespace", "name", "oid", "bits"],
         ("p", ["a", "b"]),
     ),
     CurveTypes.MONTGOMERY_PRIME: (
         "params_montgomery.csv",
-        ["namespace", "name", "bits", "p", "a", "b", "n", "h", "gx", "gy"],
-        ["namespace", "name", "bits"],
+        ["namespace", "name", "oid", "bits", "p", "a", "b", "n", "h", "gx", "gy"],
+        ["namespace", "name", "oid", "bits"],
         ("p", ["a", "b"]),
     ),
     CurveTypes.TWISTEDEDWARDS_PRIME: (
         "params_twistededwards.csv",
-        ["namespace", "name", "bits", "p", "a", "d", "n", "h", "gx", "gy"],
-        ["namespace", "name", "bits"],
+        ["namespace", "name", "oid", "bits", "p", "a", "d", "n", "h", "gx", "gy"],
+        ["namespace", "name", "oid", "bits"],
         ("p", ["a", "d"]),
     ),
     CurveTypes.EDWARDS_PRIME: (
         "params_edwards.csv",
-        ["namespace", "name", "bits", "p", "c", "d", "n", "h", "gx", "gy"],
-        ["namespace", "name", "bits"],
+        ["namespace", "name", "oid", "bits", "p", "c", "d", "n", "h", "gx", "gy"],
+        ["namespace", "name", "oid", "bits"],
         ("p", ["c", "d"]),
     ),
 }
